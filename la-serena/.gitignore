@@ -1,0 +1,12 @@
+# Material original y derivados pesados: no versionar
+00_originales/
+01_proxies/
+02_audio/
+05_export/
+.venv/
+*.mp4
+*.MP4
+*.mov
+*.jpg
+*.mp3
+*.wav
